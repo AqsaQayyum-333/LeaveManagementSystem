@@ -1,0 +1,28 @@
+﻿@model IEnumerable<LeaveManagementSystem.Models.Leave>
+
+<h2>My Leaves</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Type</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var l in Model)
+        {
+            <tr>
+                <td>@l.LeaveType</td>
+                <td>@l.StartDate.ToShortDateString()</td>
+                <td>@l.EndDate.ToShortDateString()</td>
+                <td>@l.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+
